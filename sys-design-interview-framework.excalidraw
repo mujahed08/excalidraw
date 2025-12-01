@@ -1,0 +1,97 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "oiB7udxjF6_7WtvXnK2ch",
+      "type": "line",
+      "x": 589.94921875,
+      "y": 267.7265625,
+      "width": 6.6953125,
+      "height": 554.42578125,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aq",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 141061250,
+      "version": 56,
+      "versionNonce": 720174338,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1764180658820,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -6.6953125,
+          554.42578125
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "fwzB6x8Wv0foX0054c4s_",
+      "type": "text",
+      "x": 610.48828125,
+      "y": 267.1640625,
+      "width": 464.80859375,
+      "height": 550,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "ar",
+      "roundness": null,
+      "seed": 369464926,
+      "version": 732,
+      "versionNonce": 1264468766,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1764180630264,
+      "link": null,
+      "locked": false,
+      "text": "1. Ask questions and clarify the requirements\n - Understand the problem and sets \n    the scope of design\n\n2. Propose high level design and buy-in\n - agree on the system to design\n\n3. Design the system \n - You shall work with interviewer\n - Draw a blue print of the system at high\n    level\n - Interviewer may dig you into some\n    components\n - Keep an eye on the time, time management\n    is very important\n\n\n4. Wrap up the interview\n - recap the system components\n - identify botelnecks and talk about\n    improvement\n- ",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1. Ask questions and clarify the requirements\n - Understand the problem and sets \n    the scope of design\n\n2. Propose high level design and buy-in\n - agree on the system to design\n\n3. Design the system \n - You shall work with interviewer\n - Draw a blue print of the system at high\n    level\n - Interviewer may dig you into some\n    components\n - Keep an eye on the time, time management\n    is very important\n\n\n4. Wrap up the interview\n - recap the system components\n - identify botelnecks and talk about\n    improvement\n- ",
+      "autoResize": false,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff",
+    "lockedMultiSelections": {}
+  },
+  "files": {}
+}
